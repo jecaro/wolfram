@@ -38,5 +38,5 @@ experience.
 [Elementary_cellular_automaton]: https://en.wikipedia.org/wiki/Elementary_cellular_automaton
 [demo]: ./demo.png
 [nix]: https://nixos.org/
-[status-png]: https://github.com/jecaro/wolfram/workflows/CI/badge.svg
+[status-png]: https://github.com/jecaro/wolfram/actions/workflows/nix-build.yml/badge.svg
 [status]: https://github.com/jecaro/wolfram/actions
